@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "company": "CodeAlpha",
+    "position": "Frontend Developer Intern",
+    "duration": "2026 - Present",
+    "location": "Remote",
+    "type": "Internship",
+    "description": "Developing responsive and interactive web applications using HTML, CSS, and JavaScript while improving UI/UX and implementing modern frontend development practices.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Responsive Design",
+      "Git",
+      "GitHub"
+    ]
+    
+  },
+  {
+    "id": 2,
+    "company": "Techno Future India (TFI)",
+    "position": "MERN Stack Developer Intern",
+    "duration": "2026",
+    "location": "Remote",
+    "type": "Internship",
+    "description": "Worked on full-stack web application development using the MERN stack. Built responsive user interfaces, integrated backend APIs, and gained hands-on experience with MongoDB, Express.js, React, and Node.js.",
+    "technologies": [
+      "MongoDB",
+      "Express.js",
+      "React",
+      "Node.js",
+      "REST API",
+      "JavaScript",
+      "Git"
+    ]
+    
+  },
+  {
+    "id": 3,
+    "company": "DecodeLabs",
+    "position": "Python Programmer Intern",
+    "duration": "2026",
+    "location": "Remote",
+    "type": "Internship",
+    "description": "Developed programming skills through Python-based tasks, debugging, logical problem solving, and real-world coding assignments while improving software development fundamentals.",
+    "technologies": [
+      "Python",
+      "OOP",
+      "Problem Solving",
+      "Debugging",
+      "Algorithms",
+      "Data Structures"
+    ]
+    
+  }
+]

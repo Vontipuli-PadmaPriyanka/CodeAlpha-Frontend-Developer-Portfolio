@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "title": "IoT Based Smart System (Home Energy Tracker)",
+    "category": "IoT",
+    "featured": true,
+    "description": "An IoT-based smart energy management system designed to monitor and analyze household electricity consumption in real time. The system integrates sensors, cloud computing, and data visualization to help users track power usage and improve energy efficiency.",
+    "features": [
+      "Real-time energy monitoring",
+      "Cloud-based data storage",
+      "Power consumption analytics",
+      "Data visualization dashboard",
+      "Energy usage optimization"
+    ],
+    "technologies": [
+      "IoT",
+      "Cloud Computing",
+      "Sensors",
+      "Embedded Systems",
+      "Data Visualization"
+    ],
+    "video": "assets/videos/iot-demo.mp4",
+    "github":"https://github.com/Vontipuli-PadmaPriyanka/IoT_Home-Energy-Tracker"
+  },
+  {
+    "id": 2,
+    "title": "Internship Portal",
+    "category": "Web Development",
+    "featured": true,
+    "description": "A full-stack Internship Portal developed using the MERN Stack that connects students, recruiters, and administrators. The platform supports internship postings, role-based authentication, application tracking, profile management, and responsive user interfaces.",
+    "features": [
+      "Student, Recruiter and Admin login",
+      "Role-based authentication",
+      "Internship posting",
+      "Internship application tracking",
+      "Student profile management",
+      "Responsive user interface",
+      "REST API integration"
+    ],
+    "technologies": [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "REST API"
+    ],
+    "github": "https://github.com/Vontipuli-PadmaPriyanka/Intern_portal.git",
+    "image": "assets/images/intern-portal1.png"
+  }
+]

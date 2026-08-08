@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "title": "The Joy of Computing Using Python",
+    "organization": "NPTEL",
+    "description": "Successfully completed the NPTEL online certification course 'The Joy of Computing Using Python' and secured an Elite Silver certification with a score of 77%.",
+    "score": "77%",
+    "grade": "Elite Silver",
+    "duration": "12 Weeks",
+    "year": "2026",
+    "skills": [
+      "Python",
+      "Problem Solving",
+      "Programming",
+      "Algorithms"
+    ],
+    "certificateImage": "assets/images/Certificate1.png",
+    "verifyLink": "",
+    "featured": true
+  }
+]

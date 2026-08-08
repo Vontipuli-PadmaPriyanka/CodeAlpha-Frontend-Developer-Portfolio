@@ -1,0 +1,223 @@
+/*==================================================
+            GOOGLE FONTS
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/*==================================================
+            ROOT VARIABLES
+==================================================*/
+
+:root{
+
+    /*========== Colors ==========*/
+
+    --primary-color:#7C3AED;
+    --secondary-color:#06B6D4;
+    --accent-color:#9333EA;
+
+    --background-color:#0F172A;
+    --surface-color:#111827;
+
+    --card-color:rgba(255,255,255,0.08);
+
+    --text-color:#FFFFFF;
+    --text-light:#CBD5E1;
+    --text-muted:#94A3B8;
+
+    --white:#FFFFFF;
+    --black:#000000;
+
+    --success:#22C55E;
+    --warning:#FACC15;
+    --danger:#EF4444;
+    --info:#3B82F6;
+
+    --border-color:rgba(255,255,255,0.12);
+
+
+
+    /*========== Gradients ==========*/
+
+    --primary-gradient:linear-gradient(
+        135deg,
+        #7C3AED,
+        #06B6D4
+    );
+
+    --secondary-gradient:linear-gradient(
+        135deg,
+        #9333EA,
+        #7C3AED
+    );
+
+    --dark-gradient:linear-gradient(
+        135deg,
+        #0F172A,
+        #1E293B
+    );
+
+
+
+    /*========== Fonts ==========*/
+
+    --font-family:'Poppins',sans-serif;
+
+    --font-light:300;
+    --font-regular:400;
+    --font-medium:500;
+    --font-semibold:600;
+    --font-bold:700;
+    --font-extra-bold:800;
+
+
+
+    /*========== Font Sizes ==========*/
+
+    --fs-xs:0.75rem;
+    --fs-sm:0.875rem;
+    --fs-md:1rem;
+    --fs-lg:1.2rem;
+    --fs-xl:1.5rem;
+    --fs-2xl:2rem;
+    --fs-3xl:2.8rem;
+    --fs-4xl:3.8rem;
+
+
+
+    /*========== Border Radius ==========*/
+
+    --radius-sm:8px;
+    --radius-md:12px;
+    --radius-lg:20px;
+    --radius-xl:30px;
+    --radius-round:50%;
+
+
+
+    /*========== Shadows ==========*/
+
+    --shadow-sm:0 4px 10px rgba(0,0,0,0.15);
+
+    --shadow-md:0 8px 20px rgba(0,0,0,0.25);
+
+    --shadow-lg:0 15px 35px rgba(0,0,0,0.35);
+
+    --shadow-glow:0 0 20px rgba(124,58,237,.45);
+
+
+
+    /*========== Spacing ==========*/
+
+    --space-xs:5px;
+    --space-sm:10px;
+    --space-md:20px;
+    --space-lg:40px;
+    --space-xl:60px;
+    --space-2xl:80px;
+    --space-3xl:100px;
+
+
+
+    /*========== Container Width ==========*/
+
+    --container-width:1200px;
+
+
+
+    /*========== Navbar ==========*/
+
+    --navbar-height:80px;
+
+    --navbar-bg:rgba(15,23,42,.80);
+
+    --navbar-blur:18px;
+
+
+
+    /*========== Buttons ==========*/
+
+    --btn-padding:14px 34px;
+
+    --btn-radius:40px;
+
+
+
+    /*========== Cards ==========*/
+
+    --card-padding:30px;
+
+    --card-radius:20px;
+
+
+
+    /*========== Transition ==========*/
+
+    --transition-fast:.3s ease;
+
+    --transition-normal:.4s ease;
+
+    --transition-slow:.6s ease;
+
+
+
+    /*========== Z-Index ==========*/
+
+    --z-loader:9999;
+
+    --z-navbar:999;
+
+    --z-dropdown:100;
+
+    --z-tooltip:50;
+
+
+
+    /*========== Scrollbar ==========*/
+
+    --scrollbar-width:10px;
+
+}
+
+
+
+/*==================================================
+            DARK MODE VARIABLES
+==================================================*/
+
+[data-theme="dark"]{
+
+    --background-color:#0F172A;
+
+    --surface-color:#111827;
+
+    --card-color:rgba(255,255,255,.08);
+
+    --text-color:#FFFFFF;
+
+    --text-light:#CBD5E1;
+
+}
+
+
+
+/*==================================================
+            LIGHT MODE VARIABLES
+==================================================*/
+
+[data-theme="light"]{
+
+    --background-color:#F8FAFC;
+
+    --surface-color:#FFFFFF;
+
+    --card-color:#FFFFFF;
+
+    --text-color:#0F172A;
+
+    --text-light:#475569;
+
+    --border-color:#E2E8F0;
+
+}

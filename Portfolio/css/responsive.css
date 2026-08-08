@@ -1,0 +1,284 @@
+/* ==========================================
+   RESPONSIVE.CSS
+   Responsive Design for Portfolio
+==========================================*/
+
+/* ---------- Large Screens (1200px and below) ---------- */
+@media screen and (max-width:1200px){
+
+    .container{
+        width:90%;
+    }
+
+    .hero-content{
+        gap:50px;
+    }
+
+    .hero-text h1{
+        font-size:3rem;
+    }
+
+    .section{
+        padding:80px 6%;
+    }
+
+}
+
+
+/* ---------- Laptops (992px and below) ---------- */
+@media screen and (max-width:992px){
+
+    .hero-content{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .hero-text{
+        width:100%;
+    }
+
+    .hero-image{
+        width:300px;
+        margin:auto;
+    }
+
+    .about-content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .skills-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .projects-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .certificate-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+
+/* ---------- Tablets (768px and below) ---------- */
+@media screen and (max-width:768px){
+
+    html{
+        font-size:15px;
+    }
+
+    nav{
+        padding:15px 6%;
+    }
+
+    .logo{
+        font-size:1.6rem;
+    }
+
+    /* Hide Desktop Menu */
+
+    .nav-links{
+        display:none;
+    }
+
+    /* Show Hamburger */
+
+    .menu-btn{
+        display:block;
+        font-size:2rem;
+        cursor:pointer;
+    }
+
+    /* Mobile Navigation */
+
+    .mobile-menu{
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        background:#111827;
+
+        display:flex;
+        flex-direction:column;
+
+        text-align:center;
+
+        display:none;
+    }
+
+    .mobile-menu.active{
+        display:flex;
+    }
+
+    .mobile-menu a{
+
+        padding:18px;
+
+        color:white;
+
+        text-decoration:none;
+    }
+
+    .hero{
+        min-height:100vh;
+        padding-top:90px;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .about-content{
+
+        flex-direction:column;
+    }
+
+    .skills-container{
+        grid-template-columns:1fr;
+    }
+
+    .projects-container{
+        grid-template-columns:1fr;
+    }
+
+    .certificate-container{
+        grid-template-columns:1fr;
+    }
+
+    .timeline::before{
+        left:15px;
+    }
+
+    .timeline-item{
+        margin-left:35px;
+    }
+
+    .contact-container{
+        flex-direction:column;
+    }
+
+    .contact-info{
+        margin-bottom:30px;
+    }
+
+}
+
+
+/* ---------- Mobile Phones (576px and below) ---------- */
+@media screen and (max-width:576px){
+
+    html{
+        font-size:14px;
+    }
+
+    section{
+        padding:60px 20px;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .hero h2{
+        font-size:1.2rem;
+    }
+
+    .hero p{
+        font-size:.95rem;
+    }
+
+    .hero-image{
+        width:220px;
+    }
+
+    .btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .project-card img{
+        height:180px;
+    }
+
+    .skill-card{
+
+        padding:18px;
+    }
+
+    .contact-form{
+
+        padding:20px;
+    }
+
+    input,
+    textarea{
+        font-size:15px;
+    }
+
+    footer{
+
+        text-align:center;
+    }
+
+}
+
+
+/* ---------- Small Phones (400px and below) ---------- */
+@media screen and (max-width:400px){
+
+    .hero h1{
+        font-size:1.8rem;
+    }
+
+    .section-title{
+        font-size:2rem;
+    }
+
+    .logo{
+        font-size:1.3rem;
+    }
+
+    .hero-image{
+        width:180px;
+    }
+
+    .project-card img{
+        height:160px;
+    }
+
+    .card{
+        padding:15px;
+    }
+
+}
+
+
+/* ---------- Landscape Phones ---------- */
+@media screen and (max-height:500px){
+
+    .hero{
+        padding-top:120px;
+        min-height:auto;
+    }
+
+}
